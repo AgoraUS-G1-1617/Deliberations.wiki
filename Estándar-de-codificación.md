@@ -60,6 +60,7 @@ Dentro de cada método se deben diferenciar (como mínimo) cuatro partes, a sabe
 Del mismo modo, la variable de retorno deberá llamarse _res_.
 
 _Ejemplo válido:_
+```
 public static Thread saveThread(Thread thread) {
 	Assert.isTrue(thread.getId() != 0);
 	Assert.isTrue(checkPrincipal(thread.getUser()));
@@ -74,8 +75,9 @@ public static Thread saveThread(Thread thread) {
 	
 	return res;
 }
-
+```
 _Ejemplo no válido:_
+```
 public static Thread saveThread(Thread thread) {
 
 
@@ -87,7 +89,7 @@ public static Thread saveThread(Thread thread) {
 	return threadRepository.save(thread);
 
 }
-
+```
 ### Otros
 Además de lo anterior, se recomienda aplicar las siguientes prácticas:
 * Utilizar anotaciones JavaDoc en la medida de lo posible.
